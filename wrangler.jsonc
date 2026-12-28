@@ -1,0 +1,9 @@
+{
+  // CarColorPhotos — Cloudflare Workers static assets (same setup as Ordinary Korean Life).
+  "name": "carcolorphotos",
+  "compatibility_date": "2026-12-21",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}

@@ -1,0 +1,7 @@
+# QA / preview screenshots (local only — not part of the repo)
+preview-*.png
+live-*.png
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carcolorphotos.jdo0305.workers.dev/sitemap.xml
