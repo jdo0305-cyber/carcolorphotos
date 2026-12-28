@@ -7,3 +7,5 @@ README.md
 GUIDELINES.md
 tools/**
 preview-*.png
+.wrangler
+.wrangler/**
