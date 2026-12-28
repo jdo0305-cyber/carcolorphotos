@@ -6,6 +6,14 @@ An English-language, U.S.-facing reference for **real photos of Korean-spec Kia 
 > No AdSense / GSC / Bing yet. Local folder keeps its original name `real-car-colors-pilot/`.
 > Reading rules: **`GUIDELINES.md`** (the user's `#19132` standard, saved in full).
 
+## Live deployment (2026-12-28)
+
+- **URL:** https://carcolorphotos.jdo0305.workers.dev (free `*.workers.dev` subdomain; no custom domain, no payment)
+- **Repo:** https://github.com/jdo0305-cyber/carcolorphotos (public, `main`)
+- **Cloudflare:** Workers & Pages → Worker `carcolorphotos` (static assets only) ← Workers Builds connected to the GitHub repo. Deploy command `npx wrangler deploy`, build command none, root `/`. Every push to `main` auto-deploys.
+- **First build:** `#a83bc3fe` (commit `d7e3380`, 2026-12-28 14:52 KST). A build created `.wrangler/tmp/*.pid` in the repo root, so `.assetsignore` now also lists `.wrangler` and `.wrangler/**`; commit `54a0899` removed it (worker version `a772998b`, Ready).
+- **Verified live:** all pages 200 (clean URLs; `/about.html` etc. 307 → `/about`), 21 WebP 200, `/.git/config` `/.git/HEAD` `/wrangler.jsonc` `/.assetsignore` `/README.md` `/GUIDELINES.md` `/tools/*` `/preview-*.png` `/.wrangler/*` → 404, desktop 1280 + mobile 390 console errors 0 · overflow 0 · Korean text 0.
+
 ## Folder layout
 
 ```
