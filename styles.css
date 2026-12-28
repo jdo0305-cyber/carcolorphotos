@@ -460,7 +460,25 @@ figure { margin-left: 0; margin-right: 0; }
   justify-content: center; padding-top: 36px; padding-bottom: 26px;
 }
 @media (max-width: 1080px) {
-  .article-layout { grid-template-columns: minmax(0, var(--reading)); gap: 26px; }
+  /* Single column: the lead photo moves above the notice and TOC, right under the headline */
+  .article-layout { display: flex; flex-direction: column; align-items: center; gap: 0; }
+  .article-body { display: contents; }
+  .article-layout > .toc,
+  .article-body > * { width: 100%; max-width: var(--reading); }
+  .article-body > * { order: 4; }
+  .article-body > .article-hero { order: 1; margin-bottom: 1.6rem; }
+  .article-body > .notice { order: 2; }
+  .article-layout > .toc { order: 3; margin-bottom: 26px; }
+}
+@media (max-width: 560px) {
+  /* Compact article header so the lead photo is visible in the first screen */
+  .page-hero { padding: 22px 0 18px; }
+  .page-hero .breadcrumbs { margin-bottom: .55rem; }
+  .page-hero .korean-spec-line { padding: .55rem .8rem; font-size: .84rem; margin-bottom: .7rem; }
+  .page-hero h1 { font-size: 1.72rem; line-height: 1.12; margin: .45rem 0; }
+  .page-hero .dek { font-size: .96rem; line-height: 1.5; margin-bottom: .7rem; }
+  .page-hero .article-meta { font-size: .78rem; gap: .25rem .75rem; }
+  .article-layout { padding-top: 20px; }
 }
 
 .toc {
