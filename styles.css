@@ -647,7 +647,7 @@ figure { margin-left: 0; margin-right: 0; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: #c9c4b6; margin-top: 0; }
-.footer-inner { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 2.2rem; padding: 52px 0 34px; }
+.footer-inner { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr; gap: 2.2rem; padding: 52px 22px 34px; }
 .site-footer h2 { color: #fbf7ec; font-family: var(--font-serif); font-size: 1.25rem; margin-bottom: .5rem; }
 .site-footer h3 { color: #f4efe3; font-size: .76rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; margin-bottom: .8rem; }
 .site-footer p { font-size: .88rem; line-height: 1.65; margin-bottom: .9rem; }
@@ -659,13 +659,13 @@ figure { margin-left: 0; margin-right: 0; }
 .footer-brand:hover { color: #fff; text-decoration: none; }
 .footer-brand em { font-style: normal; color: #f0a48d; }
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, .1); padding: 1.1rem 0 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, .1); padding: 1.1rem 22px 1.5rem;
   display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; align-items: center;
   font-size: .78rem; color: #9e998c;
 }
 .footer-bottom p { margin: 0; font-size: .78rem; }
 .footer-legal { max-width: 1420px; margin: 0 auto; }
-@media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; gap: 1.8rem; padding: 42px 0 26px; } }
+@media (max-width: 900px) { .footer-inner { grid-template-columns: 1fr 1fr; gap: 1.8rem; padding: 42px 22px 26px; } }
 @media (max-width: 560px) { .footer-inner { grid-template-columns: 1fr; } }
 
 /* ---------- Motion & print ---------- */
@@ -677,4 +677,39 @@ figure { margin-left: 0; margin-right: 0; }
   .site-header, .site-footer, .toc, .progress-bar, .related { display: none !important; }
   .article-layout { display: block; padding: 0; }
   body { background: #fff; font-size: 11pt; }
+}
+
+/* ---------- Footer social — colorful short-video buttons ---------- */
+.container.footer-social {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 1rem 2rem; padding: 34px 22px 30px; border-bottom: 1px solid rgba(255, 255, 255, .1);
+}
+.footer-social-copy { flex: 1 1 320px; min-width: 240px; }
+.site-footer .footer-social-title { margin: 0 0 .3rem; color: #fbf7ec; font-family: var(--font-serif); font-size: 1.35rem; }
+.site-footer .footer-social-sub { margin: 0; color: #b9b3a4; font-size: .9rem; }
+.sns-list { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.follow-cta { margin: 1.2rem 0 1.7rem; }
+a.sns-btn {
+  display: inline-flex; align-items: center; gap: .7rem;
+  min-height: 54px; padding: 8px 26px 8px 9px; max-width: 100%;
+  border-radius: 999px; border: 2px solid #fff;
+  background: #fff; color: #101820; font-size: 1rem; font-weight: 750; line-height: 1.15;
+  text-decoration: none; white-space: nowrap;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, .28), 0 10px 24px rgba(0, 0, 0, .32);
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+a.sns-btn:hover, a.sns-btn:focus-visible { transform: translateY(-2px); text-decoration: none; color: #fff; }
+a.sns-btn.sns-yt:hover, a.sns-btn.sns-yt:focus-visible { background: #FF0000; border-color: #FF0000; box-shadow: 0 5px 0 rgba(0, 0, 0, .24), 0 14px 32px rgba(255, 0, 0, .42); }
+a.sns-btn.sns-tt:hover, a.sns-btn.sns-tt:focus-visible { background: #111111; border-color: #111111; box-shadow: 0 5px 0 rgba(0, 0, 0, .32), 0 14px 32px rgba(0, 0, 0, .55); }
+.sns-ico { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 38px; height: 38px; border-radius: 11px; background: #fff; }
+.sns-ico svg { display: block; }
+.sns-txt { display: inline-flex; align-items: baseline; gap: .4rem; }
+.sns-txt strong { font-size: 1rem; font-weight: 800; letter-spacing: .01em; }
+.sns-txt em { font-style: normal; font-size: .85rem; font-weight: 600; color: #4d5b69; }
+a.sns-btn:hover .sns-txt em, a.sns-btn:focus-visible .sns-txt em { color: #fff; opacity: .95; }
+.follow-cta a.sns-btn { border-color: #e8e2d4; box-shadow: 0 2px 0 rgba(16, 24, 32, .12), 0 8px 20px rgba(16, 24, 32, .12); }
+@media (max-width: 720px) {
+  .container.footer-social { padding: 28px 22px 26px; }
+  .sns-list { flex-direction: column; align-items: stretch; width: 100%; }
+  a.sns-btn { width: 100%; justify-content: flex-start; }
 }
