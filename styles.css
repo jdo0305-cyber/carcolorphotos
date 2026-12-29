@@ -706,6 +706,7 @@ a.sns-btn.sns-tt:hover, a.sns-btn.sns-tt:focus-visible { background: #111111; bo
 .sns-txt { display: inline-flex; align-items: baseline; gap: .4rem; }
 .sns-txt strong { font-size: 1rem; font-weight: 800; letter-spacing: .01em; }
 .sns-txt em { font-style: normal; font-size: .85rem; font-weight: 600; color: #4d5b69; }
+a.sns-btn:hover .sns-txt strong, a.sns-btn:focus-visible .sns-txt strong,
 a.sns-btn:hover .sns-txt em, a.sns-btn:focus-visible .sns-txt em { color: #fff; opacity: .95; }
 .follow-cta a.sns-btn { border-color: #e8e2d4; box-shadow: 0 2px 0 rgba(16, 24, 32, .12), 0 8px 20px rgba(16, 24, 32, .12); }
 @media (max-width: 720px) {
