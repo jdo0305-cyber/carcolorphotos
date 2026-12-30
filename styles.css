@@ -714,3 +714,18 @@ a.sns-btn:hover .sns-txt em, a.sns-btn:focus-visible .sns-txt em { color: #fff; 
   .sns-list { flex-direction: column; align-items: stretch; width: 100%; }
   a.sns-btn { width: 100%; justify-content: flex-start; }
 }
+
+/* ---------- Good Fit / Skip If — two-box verdict summary (2026-12-30, photo-first v2) ---------- */
+.verdict-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0 0 1.7rem; }
+.verdict-box { border-radius: var(--radius); border: 1px solid; padding: 1rem 1.15rem .95rem; }
+.verdict-box h3 { font-family: var(--font-sans); font-size: .95rem; font-weight: 800; letter-spacing: .01em; line-height: 1.3; margin: 0 0 .5rem; }
+.verdict-box ul { margin: 0; padding-left: 1.1em; }
+.verdict-box li { font-size: .95rem; line-height: 1.5; margin-bottom: .35rem; }
+.verdict-box li:last-child { margin-bottom: 0; }
+.verdict-good { background: #f0fdf4; border-color: #86efac; }
+.verdict-good h3 { color: #166534; }
+.verdict-good li::marker { color: #16a34a; }
+.verdict-skip { background: #fffbeb; border-color: #fcd34d; }
+.verdict-skip h3 { color: #92400e; }
+.verdict-skip li::marker { color: #d97706; }
+@media (max-width: 640px) { .verdict-grid { grid-template-columns: 1fr; } }

@@ -28,77 +28,125 @@
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/favicon.ico" rel="icon" sizes="any"/>
 <link href="/styles.css" rel="stylesheet"/>
+<style>
+/* Photo-first v2 (guide #4 only): compact 4-row Quick Summary + mobile section order. Desktop TOC stays in its left column. */
+.table-wrap.quick-summary { margin-top: 0; }
+.table-wrap.quick-summary table { min-width: 0; }
+.table-wrap.quick-summary tbody th { width: 32%; background: #f1eee5; color: var(--ink); font-size: .8rem; font-weight: 750; letter-spacing: .02em; vertical-align: top; border-bottom: 1px solid var(--line); }
+@media (max-width: 1080px) {
+  .photo-first-v2 .article-body > .article-hero { order: 1; }
+  .photo-first-v2 .article-body > .quick-summary { order: 2; }
+  .photo-first-v2 .article-body > .photo-group { order: 3; }
+  .photo-first-v2 .article-layout > .toc { order: 4; margin: 6px 0 14px; }
+  .photo-first-v2 .article-body > .spec-group { order: 5; }
+  .photo-first-v2 .article-body > .verdict-wrap { order: 6; }
+  .photo-first-v2 .article-body > .faq-wrap { order: 7; }
+  .photo-first-v2 .article-body > .notice { order: 8; }
+  .photo-first-v2 .article-body > .sources { order: 9; }
+  .photo-first-v2 .article-body > .author-box { order: 10; }
+}
+</style>
 <script defer="" src="/app.js"></script>
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "@id": "https://carcolorphotos.jdo0305.workers.dev/guides/2027-kia-sportage-snow-white-pearl-real-photos-lounge-brown-interior#article",
-        "headline": "2027 Kia Sportage Snow White Pearl: Real Photos, Lounge Brown Interior & U.S. Trim Guide",
-        "description": "What Snow White Pearl and the Lounge Brown cabin look like on a real Korean-spec 2027 Kia Sportage 1.6 Turbo (rainy December day), plus the 2027 U.S. trims, MSRP, paint costs, colors and EPA mpg.",
-        "image": [
-          "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-hero.webp",
-          "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-front-three-quarter.webp",
-          "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-side-three-quarter.webp",
-          "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-rear-three-quarter.webp",
-          "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-driver-seat.webp",
-          "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-front-cabin.webp"
-        ],
-        "datePublished": "2026-12-30",
-        "dateModified": "2026-12-30",
-        "inLanguage": "en",
-        "articleSection": ["Kia", "Color Guides"],
-        "about": { "@type": "Car", "name": "2027 Kia Sportage", "brand": { "@type": "Brand", "name": "Kia" } },
-        "author": { "@type": "Organization", "name": "CarColorPhotos desk", "url": "https://carcolorphotos.jdo0305.workers.dev/about" },
-        "publisher": { "@id": "https://carcolorphotos.jdo0305.workers.dev/#organization" },
-        "mainEntityOfPage": "https://carcolorphotos.jdo0305.workers.dev/guides/2027-kia-sportage-snow-white-pearl-real-photos-lounge-brown-interior"
+  
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://carcolorphotos.jdo0305.workers.dev/guides/2027-kia-sportage-snow-white-pearl-real-photos-lounge-brown-interior#article",
+      "headline": "2027 Kia Sportage Snow White Pearl: Real Photos, Lounge Brown Interior & U.S. Trim Guide",
+      "description": "What Snow White Pearl and the Lounge Brown cabin look like on a real Korean-spec 2027 Kia Sportage 1.6 Turbo (rainy December day), plus the 2027 U.S. trims, MSRP, paint costs, colors and EPA mpg.",
+      "image": [
+        "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-hero.webp",
+        "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-front-three-quarter.webp",
+        "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-side-three-quarter.webp",
+        "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-rear-three-quarter.webp",
+        "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-driver-seat.webp",
+        "https://carcolorphotos.jdo0305.workers.dev/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-front-cabin.webp"
+      ],
+      "datePublished": "2026-12-30",
+      "dateModified": "2026-12-30",
+      "inLanguage": "en",
+      "articleSection": [
+        "Kia",
+        "Color Guides"
+      ],
+      "about": {
+        "@type": "Car",
+        "name": "2027 Kia Sportage",
+        "brand": {
+          "@type": "Brand",
+          "name": "Kia"
+        }
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://carcolorphotos.jdo0305.workers.dev/" },
-          { "@type": "ListItem", "position": 2, "name": "2027 Kia Sportage — Snow White Pearl", "item": "https://carcolorphotos.jdo0305.workers.dev/guides/2027-kia-sportage-snow-white-pearl-real-photos-lounge-brown-interior" }
-        ]
+      "author": {
+        "@type": "Organization",
+        "name": "CarColorPhotos desk",
+        "url": "https://carcolorphotos.jdo0305.workers.dev/about"
       },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is Snow White Pearl available on the 2027 U.S. Kia Sportage?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Yes, but only on the base LX. Kia lists Snow White Pearl as a $495 extra-cost paint on the 2027 U.S. Sportage LX. The other five trims — EX, SX, X-Line, SX Prestige and X-Pro Prestige — offer Glacial White Pearl, also $495, instead. Kia treats them as two separate pearl whites, so if matching Snow White Pearl exactly matters, the LX is the only trim that offers it." }
-          },
-          {
-            "@type": "Question",
-            "name": "What does Snow White Pearl look like in real life?",
-            "acceptedAnswer": { "@type": "Answer", "text": "In the rainy December light of these photos, Snow White Pearl read as a clean, bright white with no yellow or cream cast, even under an overcast sky. Against the gloss-black grille, black wheel-arch cladding, black mirror bases and roof rails, the contrast is strong and the body shape stays clear from across the lot. Pearl white like this looks brightest in direct sun; these photos show how it behaves on a wet, gray winter day." }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the Lounge Brown interior, and can I get it in the U.S.?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Lounge Brown is a Korean-spec interior color: a warm mid-brown, between caramel and cognac, covering the seats, door armrests and center armrest while the dash top and door tops stay black. In Korea it is offered from the Noblesse grade upward. Kia does not use the name Lounge Brown in the U.S. The closest American option is Terracotta Brown, a perforated and quilted SynTex, offered only on the X-Line AWD. U.S. shoppers choose Saturn Black cloth (LX), Saturn Black or Misty Gray SynTex (EX), Saturn Black or Carmine Red SynTex (SX), three quilted options on SX Prestige, or quilted Saturn Black on X-Pro Prestige." }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does the 2027 Kia Sportage cost?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The 2027 U.S. Sportage gas model starts at $28,990 for the LX FWD and runs to $39,890 for the X-Pro Prestige AWD, excluding the $1,495 destination charge. The LX AWD and EX FWD are $30,790, the EX AWD $32,590, the SX FWD $34,590, the X-Line AWD $34,790, the SX Prestige FWD $36,590 and the SX Prestige AWD $38,390. Snow White Pearl adds $495 on the LX." }
-          },
-          {
-            "@type": "Question",
-            "name": "What fuel economy does the 2027 Kia Sportage get?",
-            "acceptedAnswer": { "@type": "Answer", "text": "The EPA rates front-wheel-drive 2027 Sportage gas models at 25 mpg city, 33 mpg highway and 28 mpg combined. All-wheel-drive models are rated at 24/30/26 mpg, and the X-Pro Prestige AWD is rated at 23/26/24 mpg." }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the 2027 U.S. Sportage use the 1.6 turbo engine in these photos?",
-            "acceptedAnswer": { "@type": "Answer", "text": "No. The Korean-spec car in these photos is the 1.6L turbo gasoline model (180 metric horsepower, about 178 hp) with an 8-speed automatic. In the United States the 2027 Sportage gas model uses a 2.5L GDI four rated at 187 hp and 178 lb.-ft., also with an 8-speed automatic. The only 1.6L turbo in the U.S. lineup is the Sportage Hybrid, which pairs it with an electric motor for 232 hp and a 6-speed automatic." }
+      "publisher": {
+        "@id": "https://carcolorphotos.jdo0305.workers.dev/#organization"
+      },
+      "mainEntityOfPage": "https://carcolorphotos.jdo0305.workers.dev/guides/2027-kia-sportage-snow-white-pearl-real-photos-lounge-brown-interior"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://carcolorphotos.jdo0305.workers.dev/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "2027 Kia Sportage — Snow White Pearl",
+          "item": "https://carcolorphotos.jdo0305.workers.dev/guides/2027-kia-sportage-snow-white-pearl-real-photos-lounge-brown-interior"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Snow White Pearl available on the 2027 U.S. Kia Sportage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, but only on the base LX, as an extra-cost paint. The other five gas trims — EX, SX, X-Line, SX Prestige and X-Pro Prestige — offer Glacial White Pearl instead."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Snow White Pearl look like in real life?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Clean, bright white with no yellow or cream cast, even under an overcast sky. Against the black grille, cladding and roof rails, the contrast stays crisp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get the Lounge Brown interior in the U.S.?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Lounge Brown is Korean-spec only. The closest U.S. option is Terracotta Brown quilted SynTex, offered only on the X-Line AWD."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the 2027 U.S. Sportage use the 1.6L turbo engine in these photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The U.S. gas Sportage uses a 2.5L GDI four, not this 1.6L turbo; the 1.6L turbo is sold here only in the 232-hp Sportage Hybrid."
+          }
+        }
+      ]
+    }
+  ]
+}
+
   </script>
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -116,7 +164,7 @@
   gtag('config', 'G-BLM3TH09YP');
 </script>
 </head>
-<body class="page-article">
+<body class="page-article photo-first-v2">
 <a class="skip-link" href="#main">Skip to content</a>
 <div aria-hidden="true" class="progress-bar"><span></span></div>
 <header class="site-header">
@@ -158,10 +206,10 @@
 <div class="badges">
 <span class="badge badge-kia">Kia</span>
 <span class="badge badge-type">Color guide</span>
-<span class="read-time">9 min read</span>
+<span class="read-time">4 min read</span>
 </div>
 <h1>2027 Kia Sportage Snow White Pearl: Real Photos, Lounge Brown Interior &amp; U.S. Trim Guide</h1>
-<p class="dek">Snow White Pearl is the clean, bright white most Sportage shoppers picture &mdash; yet in the United States Kia lists it only on the base LX, while the other five gas trims get Glacial White Pearl. Here is what the paint and the Korean-spec Lounge Brown cabin look like on a real 2027 Sportage 1.6 Turbo photographed on a rainy December day, plus the full 2027 U.S. trim, price, color and mpg picture.</p>
+<p class="dek">Snow White Pearl on a real Korean-spec 2027 Kia Sportage 1.6 Turbo with the Lounge Brown cabin, photographed outdoors on a rainy day in December 2026. In the U.S. the paint is an LX-only option &mdash; here is what it and the cabin really look like, plus the 2027 U.S. trims, prices and mpg.</p>
 <div class="article-meta">
 <span>By the CarColorPhotos desk</span>
 <span aria-hidden="true" class="dot"></span>
@@ -176,102 +224,98 @@
 <aside aria-label="On this page" class="toc">
 <h2>On this page</h2>
 <ol>
-<li><a href="#snow-white-pearl">Snow White Pearl in both markets</a></li>
-<li><a href="#in-person">What it looks like in person</a></li>
-<li><a href="#lounge-brown">The Lounge Brown cabin</a></li>
-<li><a href="#us-lineup">2027 U.S. trims, prices &amp; colors</a></li>
-<li><a href="#korean-vs-us">Korean-spec vs U.S. spec</a></li>
-<li><a href="#vs-rivals">How the price compares</a></li>
+<li><a href="#exterior-photos">Exterior photos</a></li>
+<li><a href="#interior-photos">Interior photos &mdash; Lounge Brown</a></li>
+<li><a href="#cargo">Cargo space</a></li>
+<li><a href="#us-lineup">2027 U.S. trims, prices &amp; mpg</a></li>
+<li><a href="#us-colors">U.S. paint &amp; interior colors</a></li>
+<li><a href="#korean-vs-us">Korean-spec vs. U.S. spec</a></li>
+<li><a href="#vs-rivals">Price vs. CR-V &amp; RAV4</a></li>
+<li><a href="#good-fit">Good fit / Skip if</a></li>
 <li><a href="#faq">FAQ</a></li>
 </ol>
 </aside>
 
 <div class="article-body">
-<div class="notice" role="note">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="22" height="22"><path d="M12 9v4m0 4h.01M10.3 3.9 2.5 17.4A2 2 0 0 0 4.2 20.4h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
-<p><strong>Korean-spec photos:</strong> Photos show Korean-spec showroom vehicles for real-life color reference. U.S. trims, features, and paint availability may differ. This Sportage was photographed outdoors at a Korean dealer lot on a rainy December day in 2026.</p>
-</div>
-
-<div class="key-points">
-<h2>The short version</h2>
-<ul>
-<li><strong>Snow White Pearl is LX-only in the U.S.:</strong> Kia lists Snow White Pearl (+$495) on the 2027 U.S. Sportage LX only. The other five gas trims &mdash; EX, SX, X-Line, SX Prestige and X-Pro Prestige &mdash; offer <strong>Glacial White Pearl</strong> (+$495) instead.</li>
-<li><strong>The photographed car:</strong> a Korean-spec 2027 Sportage <strong>1.6 Turbo gasoline</strong> (180 metric horsepower, about 178 hp) with the <strong>Lounge Brown</strong> interior, 18-inch two-tone machined-face wheels and 235/60 R18 tires, photographed on a rainy December day in 2026 before handover.</li>
-<li><strong>Different engine in America:</strong> the 2027 U.S. Sportage gas model uses a <strong>2.5L GDI four (187 hp, 178 lb.-ft.)</strong> with an 8-speed automatic. The 1.6L turbo gasoline engine is not sold in the U.S.; there, the 1.6L turbo is the <strong>232-hp Sportage Hybrid</strong>.</li>
-<li><strong>U.S. prices:</strong> the 2027 Sportage gas range starts at <strong>$28,990</strong> (LX FWD) and reaches <strong>$39,890</strong> (X-Pro Prestige AWD), excluding the $1,495 destination charge.</li>
-<li><strong>U.S. fuel economy:</strong> 25/33/28 mpg (city/highway/combined) with front-wheel drive, 24/30/26 mpg with all-wheel drive, 23/26/24 mpg for the X-Pro Prestige AWD.</li>
-<li><strong>No Lounge Brown in the U.S.:</strong> the closest American cabin is <strong>Terracotta Brown</strong> perforated-and-quilted SynTex, offered only on the X-Line AWD. Black is called <strong>Saturn Black</strong>.</li>
-</ul>
-</div>
 
 <figure class="photo photo--wide article-hero">
 <img alt="Split image: a Korean-spec 2027 Kia Sportage in Snow White Pearl on a rainy Korean dealer lot at left, and its Lounge Brown interior at right" decoding="async" height="900" loading="eager" src="/assets/photos/2027-kia-sportage-snow-white-pearl-hero.webp" width="1600"/>
-<figcaption><strong>Exterior (left) and interior (right) &mdash;</strong> Snow White Pearl on a rainy December day at a Korean dealer lot, with the Lounge Brown cabin of the same Korean-spec 2027 Sportage 1.6 Turbo.</figcaption>
+<figcaption><strong>Exterior (left) and interior (right) &mdash;</strong> Snow White Pearl and Lounge Brown on a Korean-spec 2027 Sportage 1.6 Turbo.</figcaption>
 </figure>
 
-<p><strong>Snow White Pearl</strong> on the <strong>2027 Kia Sportage 1.6 Turbo</strong> (Korean-spec) with the <strong>Lounge Brown interior</strong> &mdash; photographed outdoors at a Korean dealer lot on a rainy day in <strong>December 2026</strong>, still wearing its shipping film and seat plastic before handover.</p>
-<p>Snow White Pearl is the white most Sportage shoppers picture: clean, bright and cool, with none of the cream or yellow that some pearls pick up in flat light. In the United States, though, Kia offers it on just one 2027 Sportage gas trim &mdash; the entry LX &mdash; and gives the other five trims <strong>Glacial White Pearl</strong> instead. The Lounge Brown cabin in these photos has no U.S. name at all: the closest American option is Terracotta Brown, and only on the X-Line.</p>
-<p>Here is what Snow White Pearl and Lounge Brown look like on a real car in the rain &mdash; and how this Korean-spec 1.6 Turbo lines up against the 2027 U.S. Sportage, whose engine and trim list are different.</p>
+<div class="table-wrap quick-summary">
+<table>
+<caption>Quick summary &mdash; 2027 Kia Sportage Snow White Pearl</caption>
+<tbody>
+<tr><th scope="row">Vehicle &amp; Color</th><td><strong>2027 Kia Sportage 1.6 Turbo</strong> (Korean spec) &mdash; Snow White Pearl / Lounge Brown interior</td></tr>
+<tr><th scope="row">Starting U.S. MSRP</th><td><strong>$28,990</strong> (LX FWD) + $1,495 destination</td></tr>
+<tr><th scope="row">EPA MPG</th><td><strong>25 / 33 / 28</strong> city / hwy / combined (LX FWD); AWD trims in the table below</td></tr>
+<tr><th scope="row">Shot Conditions</th><td>Outdoors at a Korean dealer lot, rainy December 2026 &mdash; pre-delivery film and seat plastic still on</td></tr>
+</tbody>
+</table>
+</div>
 
-<h2 id="snow-white-pearl">Snow White Pearl &mdash; the same paint, but an LX-only option in the U.S.</h2>
-<p>In Korea, Snow White Pearl (paint code SWP) is an extra-cost option on every 2027 Sportage trim. In the United States, Kia's 2027 Sportage gas lineup spans <strong>13 exterior finishes</strong> across six trims, and <strong>Snow White Pearl (+$495)</strong> is listed for the <strong>LX only</strong>. Every other trim &mdash; EX, SX, X-Line, SX Prestige and X-Pro Prestige &mdash; offers <strong>Glacial White Pearl (+$495)</strong>, which Kia treats as a separate paint. Both are pearl whites, but if you want the exact Snow White Pearl name on the window sticker, the LX is the only way to get it in America.</p>
-<p>That also pins a Snow White Pearl car to the LX's other choices: the LX's six colors are Panthera Metal, Ebony Black, Fusion Black, Gravity Gray, Glacial White Pearl and Snow White Pearl, and its standard wheels are 17-inch alloys (235/65R17). The car in these photos rides on 18-inch two-tone machined-face alloys with 235/60 R18 tires &mdash; the wheel size U.S. EX and SX models get &mdash; and the white strips on the wheel arches and sills are transport protection film, not paint.</p>
+<div class="photo-group">
+
+<h2 id="exterior-photos">Exterior Photos</h2>
 <figure class="photo">
 <img alt="2027 Kia Sportage in Snow White Pearl, front three-quarter view from the left on a rainy day at a Korean dealer lot" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-front-three-quarter.webp" width="1400"/>
-<figcaption><strong>Front three-quarter &mdash;</strong> the facelifted fifth-generation face: vertical LED headlamps, a slim light bar across the nose and a gloss-black grille. Rain beaded on the hood, and the blank black plate holder is the Korean-spec front bumper.</figcaption>
+<figcaption><strong>Front three-quarter &mdash;</strong> vertical LED headlamps, a slim light bar and a gloss-black grille, beaded with rain.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="2027 Kia Sportage in Snow White Pearl, left side three-quarter view showing the roof rails and 18-inch two-tone alloy wheels" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-side-three-quarter.webp" width="1400"/>
-<figcaption><strong>Side three-quarter &mdash;</strong> Snow White Pearl over the 18-inch two-tone alloys, with roof rails, gloss-black mirror bases and black wheel-arch cladding. Blue protective tape is still on the door edges.</figcaption>
+<figcaption><strong>Side three-quarter &mdash;</strong> two-tone machined-face alloys, roof rails and black wheel-arch cladding (white strips are shipping film).</figcaption>
 </figure>
-
-<h2 id="in-person">What Snow White Pearl looks like in person &mdash; on a rainy day</h2>
-<p>On the gray, wet December day these photos were taken, Snow White Pearl stayed a <strong>clean, bright white with no yellow or cream cast</strong>. Even under an overcast sky the hood and fenders read as pure white rather than cream, and where the paint meets the gloss-black grille, the black wheel-arch trim and the roof rails, the contrast is crisp &mdash; the body shape stays clear from across the lot.</p>
-<p>Rain beaded on the hood, glass and panels, and the car was still wet when it was photographed. That is the honest condition in these pictures: no studio lights, no dry-weather polish. Pearl white like this looks brightest in direct sun, but we did not photograph this car in sun, so we will not pretend to show it. What the photos do show is how the color behaves in the flat, wet light that most winter buyers will actually see &mdash; and, as with any white, water spots and road film show up more than they would on Gravity Gray or Ebony Black.</p>
 <figure class="photo">
 <img alt="2027 Kia Sportage in Snow White Pearl, rear three-quarter view from the left with vertical LED tail lamps and SPORTAGE lettering" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-rear-three-quarter.webp" width="1400"/>
-<figcaption><strong>Rear three-quarter &mdash;</strong> the vertical LED tail lamps and the SPORTAGE lettering on the tailgate. The white patches on the lower bumper are pre-delivery protection film.</figcaption>
+<figcaption><strong>Rear three-quarter &mdash;</strong> vertical LED tail lamps and the SPORTAGE lettering on the tailgate.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="Straight rear view of a Korean-spec 2027 Kia Sportage in Snow White Pearl with a full-width light bar and Kia emblem" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-rear.webp" width="1400"/>
-<figcaption><strong>From directly behind &mdash;</strong> a thin light bar runs between the two tail lamp clusters under the Kia emblem. The rear bumper is still covered in its shipping film, and the plate recess is blank.</figcaption>
+<figcaption><strong>From directly behind &mdash;</strong> a thin light bar runs between the two tail lamp clusters under the Kia emblem.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="2027 Kia Sportage in Snow White Pearl, rear three-quarter view from the right showing the C-pillar and 18-inch wheels on a wet lot" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-rear-three-quarter-right.webp" width="1400"/>
-<figcaption><strong>From the other rear corner &mdash;</strong> the same tail lamp graphic seen from the passenger side. The windshield and rear glass reflections are blurred in the original photo for privacy.</figcaption>
+<figcaption><strong>From the other rear corner &mdash;</strong> the same tail lamp graphic seen from the passenger side.</figcaption>
 </figure>
 
-<h2 id="lounge-brown">The Lounge Brown cabin &mdash; the U.S. calls its closest match Terracotta Brown</h2>
-<p>Inside, the Korean-spec car is trimmed in a single color: <strong>Lounge Brown</strong>. It is a warm mid-brown &mdash; between caramel and cognac &mdash; spread across the seats, the door armrests and the center armrest, while the dashboard top, door tops and carpet stay black. In these photos the seats, steering wheel and headrests are still wrapped in factory plastic, so the leather grain and sheen are not how the cabin will look after handover; the brown stitching along the door panel and the seat bolsters, however, is clearly visible.</p>
-<p>In Korea, Lounge Brown is offered from the <strong>Noblesse</strong> grade upward, alongside black and Navy Gray. Kia does not use the name Lounge Brown in the United States. The nearest American interior is <strong>Terracotta Brown</strong> &mdash; a perforated and quilted SynTex &mdash; and Kia lists it only on the <strong>X-Line AWD</strong>. Everything else in the U.S. is Saturn Black or one of the accent colors: Saturn Black woven cloth on the LX, Saturn Black or Misty Gray SynTex on the EX, Saturn Black or quilted Carmine Red on the SX, three quilted choices on the SX Prestige, and quilted Saturn Black on the X-Pro Prestige.</p>
+<h2 id="interior-photos">Interior Photos — Lounge Brown</h2>
 <figure class="photo">
 <img alt="Rear door panel of a Korean-spec 2027 Kia Sportage in Lounge Brown with a chrome inside handle and brown armrest" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-rear-door.webp" width="1400"/>
-<figcaption><strong>Rear door &mdash;</strong> a soft-touch brown armrest and panel under a silver trim piece, with a satin-chrome inside handle. The black door top and blue factory plastic on the seat belt trim show how much of the cabin stays dark.</figcaption>
+<figcaption><strong>Rear door &mdash;</strong> Lounge Brown armrest and panel under a satin-silver strip; the door top stays black.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="Front door panel of a Korean-spec 2027 Kia Sportage in Lounge Brown showing the window switches and brown armrest" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-front-door.webp" width="1400"/>
-<figcaption><strong>Front door &mdash;</strong> the driver&rsquo;s door in the same Lounge Brown, with the window switches set into the armrest and black upper trim. The window area is blurred in the original photo for privacy.</figcaption>
+<figcaption><strong>Front door &mdash;</strong> window switches set into the Lounge Brown armrest, with black upper trim.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="Driver's seat in Lounge Brown inside a Korean-spec 2027 Kia Sportage, still wrapped in factory plastic, seen through the open front door" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-driver-seat.webp" width="1400"/>
-<figcaption><strong>Driver&rsquo;s seat &mdash;</strong> Lounge Brown seat, armrest and door panel around a black center console with a rotary shift dial. The plastic wrap is factory protection removed at handover.</figcaption>
+<figcaption><strong>Driver&rsquo;s seat &mdash;</strong> Lounge Brown seat and door panel around a black console with a rotary shift dial.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="Second-row bench in Lounge Brown inside a Korean-spec 2027 Kia Sportage, seats covered in protective plastic" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-second-row.webp" width="1400"/>
-<figcaption><strong>Second row &mdash;</strong> the same Lounge Brown carries through to the rear bench, with the front seat backs and a rear air vent ahead of it. The seats are still covered in blue-tinted protective plastic.</figcaption>
+<figcaption><strong>Second row &mdash;</strong> the same Lounge Brown carries through to the rear bench and front seat backs.</figcaption>
 </figure>
 <figure class="photo">
 <img alt="View from the second row of a 2027 Kia Sportage showing the Lounge Brown front seats and the dashboard with its wide display" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-lounge-brown-interior-front-cabin.webp" width="1400"/>
-<figcaption><strong>From the second row &mdash;</strong> the full front cabin: Lounge Brown seat backs and headrest edges against a black dash and center console, with a single wide display panel ahead of the rotary shift dial. The mirror and windshield are blurred in the original photo.</figcaption>
+<figcaption><strong>From the second row &mdash;</strong> Lounge Brown seats against a black dash, console and wide single display panel.</figcaption>
 </figure>
 
-<h2 id="us-lineup">What the 2027 U.S. Sportage offers</h2>
-<p>For 2027, Kia America left most of the gas Sportage range alone (pricing announced August 26, 2026). The X-Line now gets a panoramic sunroof and Smart Power Liftgate as standard equipment, and there is a new <strong>Road Rider Brown</strong> exterior with a black roof, also on the X-Line. Every 2027 U.S. Sportage gas model uses the same 2.5L GDI four &mdash; 187 hp at 6,100 rpm and 178 lb.-ft. at 4,000 rpm &mdash; backed by an 8-speed automatic, with front- or all-wheel drive. The Sportage (except the plug-in hybrid) is assembled in the United States. If you are shopping the hybrid instead, our <a href="/guides/2027-kia-sportage-hybrid-gravity-gray-real-photos-black-interior">2027 Kia Sportage Hybrid Gravity Gray guide</a> covers its 1.6L turbo hybrid, 40/42/41 mpg rating and its own seven-color palette.</p>
+<h2 id="cargo">Cargo Space</h2>
+<figure class="photo">
+<img alt="Cargo area of a Korean-spec 2027 Kia Sportage with the dual-level luggage board in the raised position and seats wrapped in plastic" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-cargo-dual-level-floor.webp" width="1400"/>
+<figcaption><strong>Cargo area &mdash;</strong> the dual-level luggage board hooked in its upper position, with the underfloor bin below.</figcaption>
+</figure>
+
+</div>
+<div class="spec-group">
+
+<h2 id="us-lineup">2027 U.S. Trims, Prices &amp; MPG</h2>
 <div class="table-wrap">
 <table>
 <caption>2027 Kia Sportage (gas) U.S. starting MSRP and EPA ratings (verified December 30, 2026)</caption>
 <thead>
-<tr><th scope="col">Trim</th><th scope="col">Drivetrain</th><th scope="col">Starting MSRP</th><th scope="col">With $1,495 destination</th><th scope="col">EPA city / highway / combined</th></tr>
+<tr><th scope="col">Trim</th><th scope="col">Drive</th><th scope="col">Starting MSRP</th><th scope="col">With destination</th><th scope="col">EPA city / hwy / combined</th></tr>
 </thead>
 <tbody>
 <tr class="is-highlight"><td>LX</td><td>FWD</td><td>$28,990</td><td>$30,485</td><td>25 / 33 / 28 mpg</td></tr>
@@ -286,8 +330,10 @@
 </tbody>
 </table>
 </div>
-<p class="table-note">Source: Kia America, <em>Kia Announces Pricing for 2027 Sportage</em> (press release 25011, August 26, 2026), kiamedia.com 2027 Sportage MSRP and Specifications pages, and Kia USA 2027 Sportage Compare Trims &amp; Specs, checked December 30, 2026. All MSRPs exclude the $1,495 destination charge and exclude tax, title and dealer fees. Every gas trim uses a 2.5L GDI four (187 hp / 178 lb.-ft.) with an 8-speed automatic. The highlighted LX FWD is the only trim that offers Snow White Pearl.</p>
-<p>On the paint side, the 2027 U.S. Sportage gas palette runs to 13 finishes, but no single trim offers more than nine of them. Here is every exterior color with its charge and the trims that offer it.</p>
+<p class="table-note">Source: Kia America, <em>Kia Announces Pricing for 2027 Sportage</em> (press release 25011, August 26, 2026), kiamedia.com 2027 Sportage MSRP and Specifications, and Kia USA 2027 Sportage Compare Trims &amp; Specs, checked December 30, 2026. MSRPs exclude the $1,495 destination charge. The highlighted LX FWD is the only trim that offers Snow White Pearl.</p>
+<p>New for 2027 on the X-Line: a panoramic sunroof and Smart Power Liftgate become standard, and Road Rider Brown with an Ebony Black roof joins the palette. Shopping the hybrid? See our <a href="/guides/2027-kia-sportage-hybrid-gravity-gray-real-photos-black-interior">2027 Kia Sportage Hybrid Gravity Gray guide</a>.</p>
+
+<h2 id="us-colors">U.S. Paint &amp; Interior Colors</h2>
 <div class="table-wrap">
 <table>
 <caption>2027 Kia Sportage (gas) U.S. exterior colors and paint costs</caption>
@@ -311,8 +357,7 @@
 </tbody>
 </table>
 </div>
-<p class="table-note">Source: Kia USA, 2027 Sportage Compare Trims &amp; Specs, and kiamedia.com 2027 Sportage MSRP options list, checked December 30, 2026. The LX offers six colors; the EX seven; the SX four; the X-Line nine; the SX Prestige seven; and the X-Pro Prestige five. The 2027 Sportage Hybrid has a different seven-color palette.</p>
-<p>Inside, the U.S. Sportage gas model offers Saturn Black in cloth or SynTex, plus a few accent colors on the upper trims &mdash; none of them called Lounge Brown.</p>
+<p class="table-note">Source: Kia USA, 2027 Sportage Compare Trims &amp; Specs, and kiamedia.com 2027 Sportage MSRP options list, checked December 30, 2026. Colors per trim: LX 6, EX 7, SX 4, X-Line 9, SX Prestige 7, X-Pro Prestige 5. The 2027 Sportage Hybrid has a different seven-color palette.</p>
 <div class="table-wrap">
 <table>
 <caption>2027 Kia Sportage (gas) U.S. interior colors by trim</caption>
@@ -329,10 +374,9 @@
 </tbody>
 </table>
 </div>
-<p class="table-note">Source: Kia USA 2027 Sportage Compare Trims &amp; Specs, checked December 30, 2026. Kia does not offer the Korean Lounge Brown name on the U.S. 2027 Sportage.</p>
+<p class="table-note">Source: Kia USA 2027 Sportage Compare Trims &amp; Specs, checked December 30, 2026.</p>
 
-<h2 id="korean-vs-us">Korean-spec vs U.S. spec at a glance</h2>
-<p>The car in these photos is Korean-spec: a <strong>2027 Sportage 1.6 Turbo</strong> gasoline model with 18-inch wheels and the Lounge Brown cabin. Its wheels and interior point to the Korean <strong>Noblesse</strong> grade, one step above the Korean entry Prestige; Korean trims do not map one-to-one onto the U.S. LX, EX, SX, X-Line, SX Prestige and X-Pro Prestige. The body and design are shared, but the engine under the hood is not.</p>
+<h2 id="korean-vs-us">Korean-Spec vs. U.S. Spec</h2>
 <div class="table-wrap">
 <table>
 <caption>Photographed Korean-spec 2027 Sportage vs the 2027 U.S. Sportage (gas)</caption>
@@ -340,32 +384,26 @@
 <tr><th scope="col">Item</th><th scope="col">Korean-spec (photographed)</th><th scope="col">2027 U.S. Sportage (gas)</th></tr>
 </thead>
 <tbody>
-<tr><td>Model year / design</td><td>2027 Sportage (facelifted fifth generation, launched in Korea in 2026)</td><td>2027 carries over the 2026 refresh &mdash; same body and exterior design</td></tr>
+<tr><td>Model year / design</td><td>2027 Sportage, facelifted fifth generation (launched in Korea in 2026)</td><td>2027 carries over the 2026 refresh &mdash; same body and exterior design</td></tr>
 <tr><td>Trim line</td><td>Prestige, Noblesse, Signature, Black Edition, Signature X-Line; this car points to Noblesse</td><td>LX, EX, SX, X-Line, SX Prestige, X-Pro Prestige</td></tr>
-<tr><td>Engine</td><td>1.6L turbo gasoline GDI, 180 metric horsepower (about 178 hp), 8-speed automatic</td><td>2.5L GDI four, 187 hp / 178 lb.-ft., 8-speed automatic &mdash; the 1.6L turbo gasoline engine is not offered in the U.S.</td></tr>
+<tr><td>Engine</td><td>1.6L turbo gasoline GDI, 180 metric hp (about 178 hp), 8-speed automatic</td><td>2.5L GDI four, 187 hp / 178 lb.-ft., 8-speed automatic &mdash; no 1.6L turbo gasoline in the U.S.</td></tr>
 <tr><td>Drivetrain</td><td>Front-wheel drive (no AWD badge on this car)</td><td>FWD on LX, EX, SX and SX Prestige; AWD standard on X-Line and X-Pro Prestige</td></tr>
-<tr class="is-highlight"><td>Exterior paint</td><td>Snow White Pearl (SWP), extra-cost on every Korean trim</td><td>Snow White Pearl +$495, LX only; Glacial White Pearl +$495 on all six trims</td></tr>
+<tr class="is-highlight"><td>Exterior paint</td><td>Snow White Pearl (SWP), extra-cost on every Korean trim</td><td>Snow White Pearl, LX only; Glacial White Pearl on all six trims</td></tr>
 <tr><td>Interior</td><td>Lounge Brown with black dash and door tops, offered from Noblesse up</td><td>No Lounge Brown; closest is Terracotta Brown SynTex on the X-Line AWD</td></tr>
 <tr><td>Wheels and tires</td><td>18-inch two-tone machined-face alloy, 235/60 R18</td><td>17-inch on LX and X-Pro Prestige (235/65R17); 18-inch on EX and SX (235/60R18); 19-inch on SX Prestige and X-Line (235/55R19)</td></tr>
 <tr><td>Cargo floor</td><td>Dual-level luggage board, shown in its raised position</td><td>Dual-level cargo floor: 36.6 cu. ft. behind the 2nd row (high) or 39.6 cu. ft. (low); 69.3 / 74.1 cu. ft. behind the 1st row</td></tr>
-<tr><td>Size</td><td>184.4 in. long, 73.4 in. wide, 108.5 in. wheelbase</td><td>Same: 184.4 in. long, 73.4 in. wide, 108.5 in. wheelbase; 7.1 in. ground clearance (FWD) or 8.3 in. (AWD)</td></tr>
+<tr><td>Size</td><td>184.4 in. long, 73.4 in. wide, 108.5 in. wheelbase</td><td>Same dimensions; 7.1 in. ground clearance (FWD) or 8.3 in. (AWD)</td></tr>
 </tbody>
 </table>
 </div>
-<p class="table-note">Sources: Kia America 2027 Sportage Specifications and 2027 Sportage pricing release, Kia USA 2027 Sportage Compare Trims &amp; Specs, and Kia Korea 2027 Sportage catalog and price list (produced November 2, 2026), all checked December 30, 2026. Korean trims, colors and option packages do not carry over one-to-one to the U.S.</p>
-<p>Because the photographed car is pre-delivery, some of what you see is shipping protection rather than equipment: the white film on the wheel arches and sills, the blue tape on the door edges, and the plastic over the seats and steering wheel. The dual-level cargo board and the 60/40 second-row seat backs in the cargo photo are real, though &mdash; the board lifts out to reveal a deep underfloor bin on Korean-spec cars, the same dual-level floor Kia fits to the U.S. Sportage.</p>
-<figure class="photo">
-<img alt="Cargo area of a Korean-spec 2027 Kia Sportage with the dual-level luggage board in the raised position and seats wrapped in plastic" decoding="async" height="788" loading="lazy" src="/assets/photos/2027-kia-sportage-snow-white-pearl-cargo-dual-level-floor.webp" width="1400"/>
-<figcaption><strong>Cargo area &mdash;</strong> the dual-level luggage board is hooked in its upper position, with the underfloor bin and fire extinguisher below it and the 60/40 seat backs still in plastic. A small sticker and the extinguisher label are blurred in the original photo.</figcaption>
-</figure>
+<p class="table-note">Sources: Kia America 2027 Sportage Specifications and pricing release, Kia USA 2027 Sportage Compare Trims &amp; Specs, and Kia Korea 2027 Sportage catalog and price list (produced November 2, 2026), all checked December 30, 2026. Korean trims and option packages do not map one-to-one onto U.S. trims.</p>
 
-<h2 id="vs-rivals">How the 2027 Sportage's starting price compares</h2>
-<p>At $28,990 the 2027 Sportage LX FWD undercuts the base front-drive 2027 Honda CR-V LX by $2,530 before destination and the 2027 Toyota RAV4 LE FWD by $3,310. The RAV4 is a different kind of comparison, though: the 2027 RAV4 is sold in the U.S. only as a hybrid or plug-in hybrid, while the Sportage and CR-V starters in this table are gas models. Against the Sportage Hybrid LX FWD ($30,590), the RAV4 LE FWD is $1,710 more before destination.</p>
+<h2 id="vs-rivals">Price vs. CR-V &amp; RAV4</h2>
 <div class="table-wrap">
 <table>
 <caption>2027 compact SUV entry prices, front-wheel drive (verified December 30, 2026)</caption>
 <thead>
-<tr><th scope="col">Model (2027)</th><th scope="col">Trim</th><th scope="col">MSRP</th><th scope="col">With destination</th><th scope="col">EPA city / highway / combined</th></tr>
+<tr><th scope="col">Model (2027)</th><th scope="col">Trim</th><th scope="col">MSRP</th><th scope="col">With destination</th><th scope="col">EPA city / hwy / combined</th></tr>
 </thead>
 <tbody>
 <tr class="is-highlight"><td>Kia Sportage (gas)</td><td>LX FWD</td><td>$28,990</td><td>$30,485</td><td>25 / 33 / 28 mpg</td></tr>
@@ -374,42 +412,53 @@
 </tbody>
 </table>
 </div>
-<p class="table-note">Sources: Kia America 2027 Sportage pricing release and Specifications (destination $1,495); Honda News, <em>2027 Honda CR-V Pricing and EPA Ratings</em> (September 9, 2026; destination $1,550); Toyota Newsroom, <em>2027 Toyota RAV4 Builds on a Fully Electrified Formula</em> (November 5, 2026) and Toyota&rsquo;s November 2026 2027 RAV4 pricing sheet (delivery, processing and handling fee $1,595, reported by <em>Toyota Report</em>, November 6, 2026), all checked December 30, 2026. The RAV4&rsquo;s fuel economy figures are Toyota&rsquo;s manufacturer estimates; the CR-V is the 1.5L turbo with a CVT.</p>
-<div class="callout callout-note">
-<span class="callout-title">Bottom line for U.S. buyers</span>
-<p>Snow White Pearl is a sharp, clean white that holds its cool in winter rain &mdash; but in the U.S. it is an LX-only option, so if you want it you are also choosing 17-inch wheels and LX equipment. On a higher trim, Glacial White Pearl is the white Kia will sell you. The Lounge Brown cabin in these photos is Korea-only; the nearest U.S. match is Terracotta Brown on the X-Line AWD, and the Korean 1.6 turbo gasoline engine under this hood is replaced in America by the 2.5L four (gas) or the 232-hp 1.6 turbo hybrid.</p>
+<p class="table-note">Sources: Kia America 2027 Sportage pricing release and Specifications (destination $1,495); Honda News, <em>2027 Honda CR-V Pricing and EPA Ratings</em> (September 9, 2026; destination $1,550); Toyota Newsroom, <em>2027 Toyota RAV4 Builds on a Fully Electrified Formula</em> (November 5, 2026) and Toyota&rsquo;s November 2026 2027 RAV4 pricing sheet (delivery, processing and handling fee $1,595, reported by <em>Toyota Report</em>, November 6, 2026), all checked December 30, 2026. The RAV4&rsquo;s mpg figures are Toyota estimates; the CR-V is the 1.5L turbo with a CVT.</p>
+
 </div>
 
-<h2 id="faq">Frequently asked questions</h2>
+<div class="verdict-wrap">
+<h2 id="good-fit">Good Fit / Skip If</h2>
+<div class="verdict-grid">
+<div class="verdict-box verdict-good">
+<h3>Good fit if you&hellip;</h3>
+<ul>
+<li>Want a clean, cool white that stays white in rain and gray winter light.</li>
+<li>Are fine with the base LX &mdash; in the U.S., Snow White Pearl is LX-only.</li>
+<li>Like a warm brown cabin (the closest U.S. match is Terracotta Brown on the X-Line AWD).</li>
+</ul>
+</div>
+<div class="verdict-box verdict-skip">
+<h3>Skip if you&hellip;</h3>
+<ul>
+<li>Want this white on EX, SX, X-Line or either Prestige trim &mdash; those get Glacial White Pearl.</li>
+<li>Need the Lounge Brown interior &mdash; it is Korean-spec only.</li>
+<li>Expect the 1.6L turbo gas engine &mdash; the U.S. gas Sportage uses a 2.5L four.</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="faq-wrap">
+<h2 id="faq">Frequently Asked Questions</h2>
 <div class="faq-list">
 <details class="faq-item">
 <summary>Is Snow White Pearl available on the 2027 U.S. Kia Sportage?</summary>
-<div class="faq-answer"><p>Yes, but only on the base LX. Kia lists Snow White Pearl as a $495 extra-cost paint on the 2027 U.S. Sportage LX. The other five trims &mdash; <strong>EX, SX, X-Line, SX Prestige and X-Pro Prestige</strong> &mdash; offer Glacial White Pearl, also $495, instead. Kia treats them as two separate pearl whites, so if matching Snow White Pearl exactly matters, the LX is the only trim that offers it.</p></div>
+<div class="faq-answer"><p>Yes, but only on the base LX, as an extra-cost paint. The other five gas trims — EX, SX, X-Line, SX Prestige and X-Pro Prestige — offer Glacial White Pearl instead.</p></div>
 </details>
 <details class="faq-item">
 <summary>What does Snow White Pearl look like in real life?</summary>
-<div class="faq-answer"><p>In the rainy December light of these photos, Snow White Pearl read as a clean, bright white with no yellow or cream cast, even under an overcast sky. Against the gloss-black grille, black wheel-arch cladding, black mirror bases and roof rails, the contrast is strong and the body shape stays clear from across the lot. Pearl white like this looks brightest in direct sun; these photos show how it behaves on a wet, gray winter day.</p></div>
+<div class="faq-answer"><p>Clean, bright white with no yellow or cream cast, even under an overcast sky. Against the black grille, cladding and roof rails, the contrast stays crisp.</p></div>
 </details>
 <details class="faq-item">
-<summary>What is the Lounge Brown interior, and can I get it in the U.S.?</summary>
-<div class="faq-answer"><p>Lounge Brown is a Korean-spec interior color: a warm mid-brown, between caramel and cognac, covering the seats, door armrests and center armrest while the dash top and door tops stay black. In Korea it is offered from the Noblesse grade upward. Kia does not use the name Lounge Brown in the U.S. The closest American option is <strong>Terracotta Brown</strong>, a perforated and quilted SynTex, offered only on the X-Line AWD. U.S. shoppers choose Saturn Black cloth (LX), Saturn Black or Misty Gray SynTex (EX), Saturn Black or Carmine Red SynTex (SX), three quilted options on SX Prestige, or quilted Saturn Black on X-Pro Prestige.</p></div>
+<summary>Can I get the Lounge Brown interior in the U.S.?</summary>
+<div class="faq-answer"><p>No. Lounge Brown is Korean-spec only. The closest U.S. option is Terracotta Brown quilted SynTex, offered only on the X-Line AWD.</p></div>
 </details>
 <details class="faq-item">
-<summary>How much does the 2027 Kia Sportage cost?</summary>
-<div class="faq-answer"><p>The 2027 U.S. Sportage gas model starts at <strong>$28,990</strong> for the LX FWD and runs to <strong>$39,890</strong> for the X-Pro Prestige AWD, excluding the $1,495 destination charge. The LX AWD and EX FWD are $30,790, the EX AWD $32,590, the SX FWD $34,590, the X-Line AWD $34,790, the SX Prestige FWD $36,590 and the SX Prestige AWD $38,390. Snow White Pearl adds $495 on the LX.</p></div>
-</details>
-<details class="faq-item">
-<summary>What fuel economy does the 2027 Kia Sportage get?</summary>
-<div class="faq-answer"><p>The EPA rates front-wheel-drive 2027 Sportage gas models at <strong>25 mpg city, 33 mpg highway and 28 mpg combined</strong>. All-wheel-drive models are rated at <strong>24/30/26 mpg</strong>, and the X-Pro Prestige AWD is rated at <strong>23/26/24 mpg</strong>.</p></div>
-</details>
-<details class="faq-item">
-<summary>Does the 2027 U.S. Sportage use the 1.6 turbo engine in these photos?</summary>
-<div class="faq-answer"><p>No. The Korean-spec car in these photos is the <strong>1.6L turbo gasoline</strong> model (180 metric horsepower, about 178 hp) with an 8-speed automatic. In the United States the 2027 Sportage gas model uses a <strong>2.5L GDI four</strong> rated at 187 hp and 178 lb.-ft., also with an 8-speed automatic. The only 1.6L turbo in the U.S. lineup is the Sportage Hybrid, which pairs it with an electric motor for 232 hp and a 6-speed automatic.</p></div>
+<summary>Does the 2027 U.S. Sportage use the 1.6L turbo engine in these photos?</summary>
+<div class="faq-answer"><p>No. The U.S. gas Sportage uses a 2.5L GDI four, not this 1.6L turbo; the 1.6L turbo is sold here only in the 232-hp Sportage Hybrid.</p></div>
 </details>
 </div>
-
-<h2 id="disclosure">Bottom line</h2>
-<p>Snow White Pearl on the 2027 Sportage is a clean, bright white that stays true in rain and flat winter light, and the Lounge Brown cabin gives it a warm, caramel-brown interior that stands out against the otherwise black-and-gray compact SUV field. Just remember the market gap: in the United States, Snow White Pearl is an LX-only option, Lounge Brown is not sold at all, and the engine is the 2.5L four rather than this car's 1.6 turbo. Match the trim and cabin name at your local dealer &mdash; Snow White Pearl on the LX, Glacial White Pearl on everything else, and Terracotta Brown on the X-Line &mdash; and what you see here is what you will get.</p>
+</div>
 <div class="notice" role="note">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="22" height="22"><path d="M12 9v4m0 4h.01M10.3 3.9 2.5 17.4A2 2 0 0 0 4.2 20.4h15.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
 <p><strong>Korean-spec photos:</strong> Photos show Korean-spec showroom vehicles for real-life color reference. U.S. trims, features, and paint availability may differ.</p>
@@ -434,7 +483,7 @@
 <span aria-hidden="true" class="author-avatar">CP</span>
 <div>
 <strong>The CarColorPhotos desk</strong>
-<p>An independent color reference for U.S. Kia and Hyundai shoppers. We photograph Korean-spec vehicles outdoors, then check U.S. trims, MSRP and paint costs against manufacturer data before publishing.</p>
+<p>An independent color reference for U.S. Kia and Hyundai shoppers. We photograph Korean-spec vehicles outdoors, then check U.S. trims, MSRP and paint costs against manufacturer data before publishing. Spotted an error? Email <a href="mailto:jdo0305@gmail.com">jdo0305@gmail.com</a>.</p>
 </div>
 </div>
 </div>

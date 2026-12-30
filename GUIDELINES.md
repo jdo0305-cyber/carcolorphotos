@@ -48,7 +48,16 @@ Every new guide, page or photo on this site must follow this file. The pilot sit
 7. **U.S. 2027 Seltos note:** there is **no Seltos Hybrid in the U.S.** — the 2027 U.S. Seltos is offered with the **2.0L gasoline and 1.6L turbo** engines only. Never call it "Seltos Hybrid".
 8. **No personal/company identifiers:** no real names, dealership names, phone numbers, Kakao/sales prompts, and no links to the Korean Tistory blog (`kiacarstory.tistory.com`).
 9. Every guide ends with **Sources & notes** (publisher, document, date checked) and the author box. Checked date in the pilot posts: **December 28, 2026**.
-10. Every guide keeps: key points box, 5+ photo captions, U.S. trim/MSRP table, color table, Korean-spec vs U.S. table where relevant, FAQ (`FAQPage` JSON-LD), internal links.
+10. Every guide keeps: **photo-first minimal-text layout (updated 2026-12-30 per user `#23227`, matching AutoSilcha `#244` gold standard)**:
+   - **Exact section order:**
+     1. Top `.korean-spec-line` + concise H1 + 1–2 sentence intro + **hero split photo immediately**
+     2. **4-row Quick Summary table** (`Vehicle & Color` / `Starting U.S. MSRP` / `EPA MPG` / `Shot Conditions`) — **NO duplicated numbers** in paragraphs below!
+     3. **Real Exterior & Interior Photos FIRST** (before trim/MSRP/spec/competitor tables!) with crisp 1-line captions
+     4. Trim/MSRP, color, Korean-spec vs U.S. & competitor tables (**each number appears ONCE**)
+     5. Short `Good Fit / Skip If` 2-box summary (green/amber)
+     6. Concise FAQ accordion (`FAQPage` JSON-LD, 3–5 short Q&As)
+     7. Sources & notes + author box
+   - **Prose minimization & zero duplication:** keep every paragraph 1–2 short sentences, cut long essay-style text, replace repeated narrative descriptions with bullets or photos, and remove duplicate Korean-spec callout boxes when the top banner already states it.
 
 ## 4. URL structure
 
