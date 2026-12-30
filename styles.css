@@ -729,3 +729,20 @@ a.sns-btn:hover .sns-txt em, a.sns-btn:focus-visible .sns-txt em { color: #fff; 
 .verdict-skip h3 { color: #92400e; }
 .verdict-skip li::marker { color: #d97706; }
 @media (max-width: 640px) { .verdict-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Photo-first v2 layout (2026-12-30): 4-row Quick Summary + mobile section order (guides #1–#4) ---------- */
+.photo-first-v2 .table-wrap.quick-summary { margin-top: 0; }
+.photo-first-v2 .table-wrap.quick-summary table { min-width: 0; }
+.photo-first-v2 .table-wrap.quick-summary tbody th { width: 32%; background: #f1eee5; color: var(--ink); font-size: .8rem; font-weight: 750; letter-spacing: .02em; vertical-align: top; border-bottom: 1px solid var(--line); }
+@media (max-width: 1080px) {
+  .photo-first-v2 .article-body > .article-hero { order: 1; }
+  .photo-first-v2 .article-body > .quick-summary { order: 2; }
+  .photo-first-v2 .article-body > .photo-group { order: 3; }
+  .photo-first-v2 .article-layout > .toc { order: 4; margin: 6px 0 14px; }
+  .photo-first-v2 .article-body > .spec-group { order: 5; }
+  .photo-first-v2 .article-body > .verdict-wrap { order: 6; }
+  .photo-first-v2 .article-body > .faq-wrap { order: 7; }
+  .photo-first-v2 .article-body > .notice { order: 8; }
+  .photo-first-v2 .article-body > .sources { order: 9; }
+  .photo-first-v2 .article-body > .author-box { order: 10; }
+}
